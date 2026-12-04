@@ -3,7 +3,8 @@
 <img width="1799" height="1999" alt="Cedi trend vs USD" src="https://github.com/user-attachments/assets/d808f6ca-ea08-4b28-aa08-e37b00048c6d" />
 
 
-### 🔗 Click on this link to interact with the live dashboard on Tableau Public: https://public.tableau.com:9443/views/ExchangerateofGHCVSUSD/CeditrendvsUSD?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+### 🔗 Click on this link to interact with the live dashboard on Tableau Public: 
+https://public.tableau.com:9443/views/ExchangerateofGHCVSUSD/CeditrendvsUSD?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 
 
