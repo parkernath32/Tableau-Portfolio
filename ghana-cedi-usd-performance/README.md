@@ -1,4 +1,4 @@
-# 💱 Performance Trend of the Ghana Cedi Against the US Dollar (1993–2023)
+# Performance Trend of the Ghana Cedi Against the US Dollar (1993–2023)
 
 <img width="1799" height="1999" alt="Cedi trend vs USD" src="https://github.com/user-attachments/assets/6235788c-1bc8-454c-8368-88c2639f1004" />
 
