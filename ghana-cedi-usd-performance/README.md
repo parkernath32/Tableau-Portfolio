@@ -5,6 +5,8 @@
 ## Interactive dashboard on Tableau Public: 
 https://public.tableau.com/app/profile/nathaniel.parker4323/viz/ExchangerateofGHCVSUSD/CeditrendvsUSD
 
+### 🔗 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/nathaniel.parker4323/viz/ExchangerateofGHCVSUSD/CeditrendvsUSD)
+
 
 
 ---
