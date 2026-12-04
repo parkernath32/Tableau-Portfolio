@@ -32,13 +32,6 @@
 
 ---
 
-## 📂 Repository Structure
-```text
-├── data/                   # Historical GHS/USD exchange rate dataset
-├── images/                 # Dashboard preview image for README
-└── README.md               # Project documentation and key findings
-```
-
 ---
 
 ## 📬 Contact
