@@ -32,8 +32,6 @@
 
 ---
 
----
-
 ## 📬 Contact
 * **Tableau Public:** https://public.tableau.com/app/profile/nathaniel.parker4323/vizzes
 * **LinkedIn:** https://www.linkedin.com/in/nathaniel-parker-phd-41251984/
