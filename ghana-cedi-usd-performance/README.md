@@ -1,6 +1,6 @@
 # 💱 Performance Trend of the Ghana Cedi Against the US Dollar (1993–2023)
 
-<img width="100%" height="1999" alt="Cedi trend vs USD" src="https://github.com/user-attachments/assets/a5b02f7b-a0de-4e59-b764-d2515d9c890f" />
+<img width="1799" height="1999" alt="Cedi trend vs USD" src="https://github.com/user-attachments/assets/6235788c-1bc8-454c-8368-88c2639f1004" />
 
 ### 🔗 [View Interactive Dashboard on Tableau Public](https://public.tableau.com/app/profile/nathaniel.parker4323/viz/ExchangerateofGHCVSUSD/CeditrendvsUSD)
 
